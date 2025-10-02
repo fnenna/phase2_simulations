@@ -1,0 +1,6 @@
+<library file="TrackEfficiency.cc">
+  <use name="FWCore/Framework"/>
+  <use name="SimDataFormats/TrackingAnalysis"/>
+  <use name="SimDataFormats/Associations"/>
+  <use name="DataFormats/Common"/>
+</library>

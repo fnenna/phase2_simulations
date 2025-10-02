@@ -1,0 +1,2192 @@
+DEBUG 2025-01-23 16:35:33.598 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-23 16:35:33.599 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-23 16:35:33.599 UTC: 	 Not using Singularity
+DEBUG 2025-01-23 16:35:33.599 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-23 16:35:33.599 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-23 16:35:33.599 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-23 16:35:33.600 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2.py
+DEBUG 2025-01-23 16:35:33.600 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-23 16:35:33.604 UTC: 	 Will use CRAB plugin PRIVATEMC (i.e. will run an a MC generation job type).
+ERROR 2025-01-23 16:35:33.604 UTC: 	 Task requests 8000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-01-23 16:35:33.604 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Task requests 8000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-01-23 16:35:33.608 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-24 08:19:17.274 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-24 08:19:17.275 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-24 08:19:17.275 UTC: 	 Not using Singularity
+DEBUG 2025-01-24 08:19:17.275 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-24 08:19:17.275 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-24 08:19:17.276 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-24 08:19:17.278 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step1_cfg.py
+DEBUG 2025-01-24 08:19:17.278 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-24 08:19:17.285 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-24 08:19:17.286 UTC: 	 Invalid CRAB configuration: A local DBS instance 'phys03' was specified for reading an input dataset of tier None.
+Datasets of tier different than USER must be read from the global DBS instance; this is, set Data.inputDBS = 'global'.
+If Data.inputDBS would not be specified, the default 'global' ('https://cmsweb.cern.ch/dbs/prod/global/DBSReader') would be used.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-01-24 08:19:17.286 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB configuration: A local DBS instance 'phys03' was specified for reading an input dataset of tier None.
+Datasets of tier different than USER must be read from the global DBS instance; this is, set Data.inputDBS = 'global'.
+If Data.inputDBS would not be specified, the default 'global' ('https://cmsweb.cern.ch/dbs/prod/global/DBSReader') would be used.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-01-24 08:19:17.294 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-24 08:20:53.374 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-24 08:20:53.374 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-24 08:20:53.374 UTC: 	 Not using Singularity
+DEBUG 2025-01-24 08:20:53.374 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-24 08:20:53.374 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-24 08:20:53.375 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-24 08:20:53.377 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step1_cfg.py
+DEBUG 2025-01-24 08:20:53.377 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-24 08:20:53.383 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-24 08:20:53.386 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-01-24 08:20:53.387 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-01-24 08:20:53.411 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-24 08:45:25.379 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-24 08:45:25.379 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-24 08:45:25.379 UTC: 	 Not using Singularity
+DEBUG 2025-01-24 08:45:25.379 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-24 08:45:25.380 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-24 08:45:25.380 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-24 08:45:25.381 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step1_cfg.py
+DEBUG 2025-01-24 08:45:25.382 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-24 08:45:25.391 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-24 08:45:25.393 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-01-24 08:45:25.393 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-01-24 08:45:25.419 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-24 09:05:22.331 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-24 09:05:22.331 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-24 09:05:22.331 UTC: 	 Not using Singularity
+DEBUG 2025-01-24 09:05:22.331 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-24 09:05:22.331 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-24 09:05:22.333 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-24 09:05:22.334 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step1_cfg.py
+DEBUG 2025-01-24 09:05:22.334 UTC: 	 Loading CRAB configuration file.
+ERROR 2025-01-24 09:05:22.342 UTC: 	 Error while loading CRAB configuration:
+Can only add objects of type ConfigSection to Configuration
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-01-24 09:05:22.342 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/WMCore/Configuration.py", line 339, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/slc7_amd64_gcc12/external/python3/3.9.14-4612d00f9f0430a19291545f1e47b4a4/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/slc7_amd64_gcc12/external/python3/3.9.14-4612d00f9f0430a19291545f1e47b4a4/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_TenMuE_0_200_Phase2_step1_cfg.py", line 12, in <module>
+    config.allowNonValidInputDataset = True
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/WMCore/Configuration.py", line 263, in __setattr__
+    raise RuntimeError(msg)
+RuntimeError: Can only add objects of type ConfigSection to Configuration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 56, in loadConfig
+    self.configuration = loadConfigurationFile(os.path.abspath(configname))
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/WMCore/Configuration.py", line 346, in loadConfigurationFile
+    raise RuntimeError(msg)
+RuntimeError: Unable to load Configuration File:
+/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_TenMuE_0_200_Phase2_step1_cfg.py
+Due to error:
+Can only add objects of type ConfigSection to ConfigurationTraceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/WMCore/Configuration.py", line 339, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/slc7_amd64_gcc12/external/python3/3.9.14-4612d00f9f0430a19291545f1e47b4a4/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/slc7_amd64_gcc12/external/python3/3.9.14-4612d00f9f0430a19291545f1e47b4a4/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_TenMuE_0_200_Phase2_step1_cfg.py", line 12, in <module>
+    config.allowNonValidInputDataset = True
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/WMCore/Configuration.py", line 263, in __setattr__
+    raise RuntimeError(msg)
+RuntimeError: Can only add objects of type ConfigSection to Configuration
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 90, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Error while loading CRAB configuration:
+Can only add objects of type ConfigSection to Configuration
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-01-24 09:05:22.364 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 Not using Singularity
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-24 18:38:11.032 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-01-24 18:38:11.034 UTC: 	 CRAB configuration file crabConfig.py not found.
+ERROR 2025-01-24 18:38:11.034 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 52, in loadConfig
+    raise ConfigurationException("CRAB configuration file %s not found." % (configname))
+CRABClient.ClientExceptions.ConfigurationException: CRAB configuration file crabConfig.py not found.
+INFO 2025-01-24 18:38:11.049 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 Not using Singularity
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-25 13:02:21.094 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-25 13:02:21.096 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step2_cfg.py
+DEBUG 2025-01-25 13:02:21.096 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-25 13:02:21.102 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-25 13:02:21.102 UTC: 	 Task requests 6000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-01-25 13:02:21.102 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Task requests 6000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-01-25 13:02:21.191 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 Not using Singularity
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-25 13:25:04.274 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-25 13:25:04.275 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step2_cfg.py
+DEBUG 2025-01-25 13:25:04.275 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-25 13:25:04.279 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-25 13:25:04.279 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-01-25 13:25:04.279 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-01-25 13:25:04.282 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-25 13:29:48.954 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-25 13:29:48.955 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-25 13:29:48.955 UTC: 	 Not using Singularity
+DEBUG 2025-01-25 13:29:48.955 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-25 13:29:48.955 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-25 13:29:48.955 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-25 13:29:48.956 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step2_cfg.py
+DEBUG 2025-01-25 13:29:48.956 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-25 13:29:48.957 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-25 13:29:48.957 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-01-25 13:29:48.957 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-01-25 13:29:49.007 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-01-25 17:12:42.067 UTC: 	 CRAB Client version: v3.241125
+DEBUG 2025-01-25 17:12:42.068 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-01-25 17:12:42.068 UTC: 	 Not using Singularity
+DEBUG 2025-01-25 17:12:42.068 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-01-25 17:12:42.068 UTC: 	 Executing command: 'submit'
+DEBUG 2025-01-25 17:12:42.068 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-01-25 17:12:42.069 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_200_Phase2_step2_cfg.py
+DEBUG 2025-01-25 17:12:42.069 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-01-25 17:12:42.071 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-01-25 17:12:42.071 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_RECO_RECOSIM_PAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+ERROR 2025-01-25 17:12:42.071 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.241125.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab_projects/crab_140X_mcRun4_TenMuE_0_200_RECO_RECOSIM_PAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+INFO 2025-01-25 17:12:42.096 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/Utilities/run_the_matrix/29621.0_TenMuE_0_200+2026D110/crab.log
+DEBUG 2025-06-30 15:11:48.295 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 15:11:48.295 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 15:11:48.295 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 15:11:48.295 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 15:11:48.295 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 15:11:48.296 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 15:11:48.297 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_PU200_cfg.py
+DEBUG 2025-06-30 15:11:48.297 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-06-30 15:11:48.299 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-06-30 15:11:48.299 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-06-30 15:11:48.299 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-06-30 15:11:48.325 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-06-30 21:25:54.545 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 21:25:54.546 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 21:25:54.546 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 21:25:54.546 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 21:25:54.546 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 21:25:54.546 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 21:25:54.547 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_PU200_cfg.py
+DEBUG 2025-06-30 21:25:54.547 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-06-30 21:25:54.554 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-06-30 21:25:54.554 UTC: 	 Task requests 8000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-06-30 21:25:54.554 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Task requests 8000 MB of memory, above the allowed maximum of 5000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-06-30 21:25:54.587 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-06-30 21:26:11.798 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 21:26:11.799 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 21:26:11.799 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 21:26:11.799 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 21:26:11.799 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 21:26:11.799 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 21:26:11.800 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_PU200_cfg.py
+DEBUG 2025-06-30 21:26:11.800 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-06-30 21:26:11.805 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-06-30 21:26:11.805 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-06-30 21:26:11.805 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-06-30 21:26:11.809 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-06-30 22:18:39.642 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 22:18:39.642 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 22:18:39.642 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 22:18:39.642 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 22:18:39.643 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 22:18:39.644 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 22:18:39.645 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2.py
+DEBUG 2025-06-30 22:18:39.645 UTC: 	 Loading CRAB configuration file.
+ERROR 2025-06-30 22:18:39.653 UTC: 	 Invalid CRAB confgituation: Parameter JobType.eventsPerLumi has been deprecated. Please remove it
+ Reason: Use Data.lumisPerFile instead
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-06-30 22:18:39.653 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB confgituation: Parameter JobType.eventsPerLumi has been deprecated. Please remove it
+ Reason: Use Data.lumisPerFile instead
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-06-30 22:18:39.680 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-06-30 22:20:21.136 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 22:20:21.136 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 22:20:21.136 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 22:20:21.136 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 22:20:21.136 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 22:20:21.137 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 22:20:21.139 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2.py
+DEBUG 2025-06-30 22:20:21.139 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-06-30 22:20:21.148 UTC: 	 Will use CRAB plugin PRIVATEMC (i.e. will run an a MC generation job type).
+ERROR 2025-06-30 22:20:21.151 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_GEN-SIM_v2' already exists 
+Please change the requestName in the config file
+ERROR 2025-06-30 22:20:21.151 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_GEN-SIM_v2' already exists 
+Please change the requestName in the config file
+INFO 2025-06-30 22:20:21.179 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-06-30 22:21:56.806 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-06-30 22:21:56.806 UTC: 	 Running on: Linux ui02.recas.ba.infn.it 3.10.0-1160.80.1.el7.x86_64 #1 SMP Tue Nov 8 15:48:59 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-06-30 22:21:56.806 UTC: 	 Not using Singularity
+DEBUG 2025-06-30 22:21:56.806 UTC: 	 Operating System: CentOS Linux 7 (Core)
+DEBUG 2025-06-30 22:21:56.806 UTC: 	 Executing command: 'submit'
+DEBUG 2025-06-30 22:21:56.807 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-06-30 22:21:56.809 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2.py
+DEBUG 2025-06-30 22:21:56.809 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-06-30 22:21:56.816 UTC: 	 Will use CRAB plugin PRIVATEMC (i.e. will run an a MC generation job type).
+ERROR 2025-06-30 22:21:56.818 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_GEN-SIM_v2' already exists 
+Please change the requestName in the config file
+ERROR 2025-06-30 22:21:56.818 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuE_0_20_GEN-SIM_v2' already exists 
+Please change the requestName in the config file
+INFO 2025-06-30 22:21:56.824 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 Not using Singularity
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-23 10:00:04.624 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-23 10:00:04.625 UTC: 	 Will use CRAB configuration file crab_TenMuPt_1_7_Phase2.py
+DEBUG 2025-07-23 10:00:04.625 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-23 10:00:04.628 UTC: 	 Will use CRAB plugin PRIVATEMC (i.e. will run an a MC generation job type).
+ERROR 2025-07-23 10:00:04.628 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-23 10:00:04.628 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM' already exists 
+Please change the requestName in the config file
+INFO 2025-07-23 10:00:04.639 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-23 19:53:33.794 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-23 19:53:33.794 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-23 19:53:33.794 UTC: 	 Not using Singularity
+DEBUG 2025-07-23 19:53:33.795 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-23 19:53:33.795 UTC: 	 Executing command: 'status'
+DEBUG 2025-07-23 19:53:33.795 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-07-23 19:53:33.796 UTC: 	 Error: crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW is not a valid CRAB project directory.
+ERROR 2025-07-23 19:53:33.796 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW is not a valid CRAB project directory.
+INFO 2025-07-23 19:53:33.807 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-23 19:57:58.488 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-23 19:57:58.488 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-23 19:57:58.488 UTC: 	 Not using Singularity
+DEBUG 2025-07-23 19:57:58.488 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-23 19:57:58.488 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-23 19:57:58.489 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-23 19:57:58.490 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_PU200_cfg.py
+DEBUG 2025-07-23 19:57:58.490 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-23 19:57:58.497 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-07-23 19:57:58.498 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-23 19:57:58.498 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-07-23 19:57:58.502 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-24 09:36:24.870 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-24 09:36:24.871 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-24 09:36:24.871 UTC: 	 Not using Singularity
+DEBUG 2025-07-24 09:36:24.871 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-24 09:36:24.871 UTC: 	 Executing command: 'status'
+DEBUG 2025-07-24 09:36:24.871 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-07-24 09:36:24.872 UTC: 	 Error: crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW is not a valid CRAB project directory.
+ERROR 2025-07-24 09:36:24.872 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_140X_mcRun4_TenMuPt_1_7_PU200_GEN-SIM-DIGI-RAW is not a valid CRAB project directory.
+INFO 2025-07-24 09:36:24.942 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-24 09:53:15.495 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-24 09:53:15.495 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-24 09:53:15.495 UTC: 	 Not using Singularity
+DEBUG 2025-07-24 09:53:15.495 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-24 09:53:15.495 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-24 09:53:15.496 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-24 09:53:15.497 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-07-24 09:53:15.497 UTC: 	 Loading CRAB configuration file.
+ERROR 2025-07-24 09:53:15.509 UTC: 	 Error while loading CRAB configuration:
+[Errno 2] No such file or directory: '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt'
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-07-24 09:53:15.509 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/WMCore/Configuration.py", line 352, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py", line 24, in <module>
+    config.Data.userInputFiles = open('/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt').readlines()
+FileNotFoundError: [Errno 2] No such file or directory: '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 56, in loadConfig
+    self.configuration = loadConfigurationFile(os.path.abspath(configname))
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/WMCore/Configuration.py", line 359, in loadConfigurationFile
+    raise RuntimeError(msg)
+RuntimeError: Unable to load Configuration File:
+/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py
+Due to error:
+[Errno 2] No such file or directory: '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt'Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/WMCore/Configuration.py", line 352, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py", line 24, in <module>
+    config.Data.userInputFiles = open('/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt').readlines()
+FileNotFoundError: [Errno 2] No such file or directory: '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt'
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 90, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Error while loading CRAB configuration:
+[Errno 2] No such file or directory: '/lustrehome/felicenenna/tau3mu/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/lista_root.txt'
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-07-24 09:53:15.530 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-24 09:53:35.475 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-24 09:53:35.476 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-24 09:53:35.476 UTC: 	 Not using Singularity
+DEBUG 2025-07-24 09:53:35.476 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-24 09:53:35.476 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-24 09:53:35.476 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-24 09:53:35.477 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-07-24 09:53:35.477 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-24 09:53:35.481 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-07-24 09:53:35.482 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-24 09:53:35.482 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+INFO 2025-07-24 09:53:35.486 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-24 10:31:19.967 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-24 10:31:19.968 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-24 10:31:19.968 UTC: 	 Not using Singularity
+DEBUG 2025-07-24 10:31:19.968 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-24 10:31:19.968 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-24 10:31:19.968 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-24 10:31:19.969 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-07-24 10:31:19.969 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-24 10:31:19.972 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-07-24 10:31:19.972 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-24 10:31:19.972 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+INFO 2025-07-24 10:31:19.989 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-24 10:48:00.941 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-24 10:48:00.942 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-24 10:48:00.942 UTC: 	 Not using Singularity
+DEBUG 2025-07-24 10:48:00.942 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-24 10:48:00.942 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-24 10:48:00.942 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-24 10:48:00.943 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-07-24 10:48:00.943 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-24 10:48:00.950 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-07-24 10:48:00.950 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-24 10:48:00.950 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+INFO 2025-07-24 10:48:00.966 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-07-25 11:56:02.866 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-07-25 11:56:02.867 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-07-25 11:56:02.867 UTC: 	 Not using Singularity
+DEBUG 2025-07-25 11:56:02.867 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-07-25 11:56:02.867 UTC: 	 Executing command: 'submit'
+DEBUG 2025-07-25 11:56:02.867 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-07-25 11:56:02.868 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-07-25 11:56:02.868 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-07-25 11:56:02.893 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-07-25 11:56:02.894 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+ERROR 2025-07-25 11:56:02.894 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM' already exists 
+Please change the requestName in the config file
+INFO 2025-07-25 11:56:02.928 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-08-06 11:19:28.251 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-08-06 11:19:28.252 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-08-06 11:19:28.252 UTC: 	 Not using Singularity
+DEBUG 2025-08-06 11:19:28.252 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-08-06 11:19:28.252 UTC: 	 Executing command: 'status'
+DEBUG 2025-08-06 11:19:28.252 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-08-06 11:19:28.254 UTC: 	 Error: crab_TenMuE_0_20_Phase2_step2_cfg.py is not a valid CRAB project directory.
+ERROR 2025-08-06 11:19:28.254 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_TenMuE_0_20_Phase2_step2_cfg.py is not a valid CRAB project directory.
+INFO 2025-08-06 11:19:28.271 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-08-06 11:19:42.616 UTC: 	 CRAB Client version: v3.250522
+DEBUG 2025-08-06 11:19:42.617 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-08-06 11:19:42.617 UTC: 	 Not using Singularity
+DEBUG 2025-08-06 11:19:42.617 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-08-06 11:19:42.617 UTC: 	 Executing command: 'status'
+DEBUG 2025-08-06 11:19:42.617 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-08-06 11:19:42.618 UTC: 	 Error: crab_projects/crab_TenMuE_0_20_Phase2_step2_cfg.py is not a valid CRAB project directory.
+ERROR 2025-08-06 11:19:42.618 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250522.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_projects/crab_TenMuE_0_20_Phase2_step2_cfg.py is not a valid CRAB project directory.
+INFO 2025-08-06 11:19:42.621 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-05 08:56:25.845 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-05 08:56:25.846 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-05 08:56:25.846 UTC: 	 Not using Singularity
+DEBUG 2025-09-05 08:56:25.846 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-05 08:56:25.846 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-05 08:56:25.846 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-05 08:56:25.847 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_cfg.py
+DEBUG 2025-09-05 08:56:25.847 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-05 08:56:25.851 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-05 08:56:25.851 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-09-05 08:56:25.851 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-09-05 08:56:25.885 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 Not using Singularity
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-05 08:57:22.442 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-05 08:57:22.443 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step1_cfg.py
+DEBUG 2025-09-05 08:57:22.443 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-05 08:57:22.447 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-05 08:57:22.447 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+ERROR 2025-09-05 08:57:22.447 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_GEN-SIM-DIGI-RAW' already exists 
+Please change the requestName in the config file
+INFO 2025-09-05 08:57:22.467 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 Not using Singularity
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-24 15:05:16.693 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-24 15:05:16.695 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-24 15:05:16.695 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-24 15:05:16.696 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-24 15:05:16.697 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_onlyOneEvent' already exists 
+Please change the requestName in the config file
+ERROR 2025-09-24 15:05:16.697 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_onlyOneEvent' already exists 
+Please change the requestName in the config file
+INFO 2025-09-24 15:05:16.713 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-26 15:21:55.508 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-26 15:21:55.509 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-26 15:21:55.509 UTC: 	 Not using Singularity
+DEBUG 2025-09-26 15:21:55.509 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-26 15:21:55.509 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-26 15:21:55.510 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-26 15:21:55.511 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-26 15:21:55.511 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-26 15:21:55.541 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-26 15:21:55.541 UTC: 	 Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-09-26 15:21:55.541 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-09-26 15:21:55.572 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-26 15:22:21.333 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-26 15:22:21.334 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-26 15:22:21.334 UTC: 	 Not using Singularity
+DEBUG 2025-09-26 15:22:21.334 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-26 15:22:21.334 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-26 15:22:21.335 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-26 15:22:21.336 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-26 15:22:21.336 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-26 15:22:21.346 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-26 15:22:21.346 UTC: 	 Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-09-26 15:22:21.346 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-09-26 15:22:21.352 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-26 15:26:07.446 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-26 15:26:07.446 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-26 15:26:07.447 UTC: 	 Not using Singularity
+DEBUG 2025-09-26 15:26:07.447 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-26 15:26:07.447 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-26 15:26:07.447 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-26 15:26:07.459 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-26 15:26:07.459 UTC: 	 Loading CRAB configuration file.
+ERROR 2025-09-26 15:26:07.482 UTC: 	 Invalid CRAB configuration: Parameter Site.whiteList is not known.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-09-26 15:26:07.483 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB configuration: Parameter Site.whiteList is not known.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-09-26 15:26:07.499 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-29 09:08:54.087 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-29 09:08:54.087 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-29 09:08:54.087 UTC: 	 Not using Singularity
+DEBUG 2025-09-29 09:08:54.088 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-29 09:08:54.088 UTC: 	 Executing command: 'status'
+DEBUG 2025-09-29 09:08:54.088 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-09-29 09:08:54.089 UTC: 	 Error: crab_projects/crab_140X_mcRun4_TenMu_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_arbitrationBestToTrackOnly_v2/ is not a valid CRAB project directory.
+ERROR 2025-09-29 09:08:54.089 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_projects/crab_140X_mcRun4_TenMu_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_arbitrationBestToTrackOnly_v2/ is not a valid CRAB project directory.
+INFO 2025-09-29 09:08:54.122 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-29 09:09:14.197 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-29 09:09:14.198 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-29 09:09:14.198 UTC: 	 Not using Singularity
+DEBUG 2025-09-29 09:09:14.198 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-29 09:09:14.198 UTC: 	 Executing command: 'status'
+DEBUG 2025-09-29 09:09:14.198 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+ERROR 2025-09-29 09:09:14.199 UTC: 	 Error: crab_projects/crab_140X_mcRun4_TenMu_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_arbitrationBestToTrackOnly_v2 is not a valid CRAB project directory.
+ERROR 2025-09-29 09:09:14.200 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/status.py", line 49, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 281, in __init__
+    SubCommand.validateOptions(self)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 691, in validateOptions
+    raise ConfigurationException(msg)
+CRABClient.ClientExceptions.ConfigurationException: [91mError[0m: crab_projects/crab_140X_mcRun4_TenMu_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_arbitrationBestToTrackOnly_v2 is not a valid CRAB project directory.
+INFO 2025-09-29 09:09:14.203 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-30 20:19:34.133 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-30 20:19:34.134 UTC: 	 Running on: Linux wn-1-1-16-b.recas.ba.infn.it 5.14.0-570.42.2.el9_6.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Sep 15 05:17:56 EDT 2025 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-30 20:19:34.134 UTC: 	 Not using Singularity
+DEBUG 2025-09-30 20:19:34.134 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-30 20:19:34.134 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-30 20:19:34.134 UTC: 	 Could not find CRAB cache file /home/condor/dir_1309496/.crab3; creating a new one.
+INFO 2025-09-30 20:19:34.135 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-30 20:19:34.135 UTC: 	 Loading CRAB configuration file.
+ERROR 2025-09-30 20:19:34.166 UTC: 	 Error while loading CRAB configuration:
+'Configuration' object has no attribute 'totalUnits'
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2025-09-30 20:19:34.166 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/WMCore/Configuration.py", line 352, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py", line 29, in <module>
+    config.totalUnits.totalUnits = 200
+AttributeError: 'Configuration' object has no attribute 'totalUnits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 56, in loadConfig
+    self.configuration = loadConfigurationFile(os.path.abspath(configname))
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/WMCore/Configuration.py", line 359, in loadConfigurationFile
+    raise RuntimeError(msg)
+RuntimeError: Unable to load Configuration File:
+/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py
+Due to error:
+'Configuration' object has no attribute 'totalUnits'Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/WMCore/Configuration.py", line 352, in loadConfigurationFile
+    modRef = load_module(cfgBaseName, modPath)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/__init__.py", line 38, in load_module
+    return imp.load_module(moduleName, moduleObj[0],
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 234, in load_module
+    return load_source(name, filename, file)
+  File "/cvmfs/cms.cern.ch/el9_amd64_gcc12/external/python3/3.9.14-8e02587b42992e07ed46b00eca9dfc3a/lib/python3.9/imp.py", line 171, in load_source
+    module = _load(spec)
+  File "<frozen importlib._bootstrap>", line 711, in _load
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_TenMuE_0_20_Phase2_step2_cfg.py", line 29, in <module>
+    config.totalUnits.totalUnits = 200
+AttributeError: 'Configuration' object has no attribute 'totalUnits'
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 90, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Error while loading CRAB configuration:
+'Configuration' object has no attribute 'totalUnits'
+Please refer to https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+See the ./crab.log file for more details.
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2025-09-30 20:19:34.241 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-09-30 20:21:00.068 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-09-30 20:21:00.069 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-09-30 20:21:00.069 UTC: 	 Not using Singularity
+DEBUG 2025-09-30 20:21:00.069 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-09-30 20:21:00.069 UTC: 	 Executing command: 'submit'
+DEBUG 2025-09-30 20:21:00.069 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-09-30 20:21:00.071 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-09-30 20:21:00.071 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-09-30 20:21:00.087 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-09-30 20:21:00.093 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v2' already exists 
+Please change the requestName in the config file
+ERROR 2025-09-30 20:21:00.093 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v2' already exists 
+Please change the requestName in the config file
+INFO 2025-09-30 20:21:00.127 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-10-01 12:12:27.057 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:12:27.057 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:12:27.057 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:12:27.058 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:12:27.058 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:12:27.058 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:12:27.059 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:12:27.059 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:27.059 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:12:27.059 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:28.972 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:12:28.972 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:12:28.972 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:31.127 UTC: 	 output : 78083
+78082
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:12:31.127 UTC: 	 Proxy valid for 21:41:22 hours
+DEBUG 2025-10-01 12:12:31.128 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:12:31.128 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:12:31.990 UTC: 	 username is fnenna
+INFO 2025-10-01 12:12:32.722 UTC: 	 Rucio client intialized for account fnenna
+ERROR 2025-10-01 12:12:32.722 UTC: 	 Error: Please specify the site where to check the write permissions. Use the --site option.
+ERROR 2025-10-01 12:12:32.723 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/checkwrite.py", line 22, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 403, in __init__
+    self.validateOptions()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/checkwrite.py", line 356, in validateOptions
+    raise ex
+CRABClient.ClientExceptions.MissingOptionException: [91mError[0m: Please specify the site where to check the write permissions. Use the --site option.
+INFO 2025-10-01 12:12:32.748 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:12:49.792 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+WARNING 2025-10-01 12:12:49.793 UTC: 	 Warning: 'crab checkwrite' command takes no arguments, 1 given. Ignoring arguments ['T2_IT_Bari'].
+DEBUG 2025-10-01 12:12:49.793 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:12:49.794 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:49.794 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:12:49.794 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:51.958 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:12:51.958 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:12:51.958 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:12:54.055 UTC: 	 output : 78060
+78059
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:12:54.056 UTC: 	 Proxy valid for 21:40:59 hours
+DEBUG 2025-10-01 12:12:54.056 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:12:54.056 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:12:55.316 UTC: 	 username is fnenna
+INFO 2025-10-01 12:12:56.105 UTC: 	 Rucio client intialized for account fnenna
+ERROR 2025-10-01 12:12:56.105 UTC: 	 Error: Please specify the site where to check the write permissions. Use the --site option.
+ERROR 2025-10-01 12:12:56.105 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/checkwrite.py", line 22, in __init__
+    SubCommand.__init__(self, logger, cmdargs)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 403, in __init__
+    self.validateOptions()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/checkwrite.py", line 356, in validateOptions
+    raise ex
+CRABClient.ClientExceptions.MissingOptionException: [91mError[0m: Please specify the site where to check the write permissions. Use the --site option.
+INFO 2025-10-01 12:12:56.109 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:13:05.749 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:13:05.750 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:13:05.750 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:13:05.750 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:13:05.750 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:13:07.946 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:13:07.946 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:13:07.946 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:13:09.947 UTC: 	 output : 78045
+78044
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:13:09.947 UTC: 	 Proxy valid for 21:40:44 hours
+DEBUG 2025-10-01 12:13:09.947 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:13:09.947 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:13:10.830 UTC: 	 username is fnenna
+INFO 2025-10-01 12:13:11.566 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:13:11.566 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:13:12.434 UTC: 	 username is fnenna
+INFO 2025-10-01 12:13:12.435 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:13:12.435 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:13:12.435 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:13:12.474 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:13:12.475 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 12:13:12.617 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+INFO 2025-10-01 12:13:12.617 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5 and copy (dummy) file ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:13:12.625 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp'
+INFO 2025-10-01 12:13:12.625 UTC: 	 Please wait...
+INFO 2025-10-01 12:13:14.466 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:13:14.466 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    event: [1759320794341] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759320794341] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    event: [1759320794342] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759320794342] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141312_ecc82fba-fc17-4c78-b7f6-8215403473b5/ecc82fba-fc17-4c78-b7f6-8215403473b5.tmp
+    
+INFO 2025-10-01 12:13:14.466 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 12:13:14.467 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:13:14.467 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:13:14.467 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 12:13:14.467 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:13:14.468 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 12:14:29.088 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:14:29.089 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:14:29.089 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:14:29.089 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:14:29.089 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:14:29.089 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:14:29.090 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:14:29.090 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:14:29.090 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:14:29.090 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:14:31.168 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:14:31.168 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:14:31.168 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:14:33.263 UTC: 	 output : 77961
+77960
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:14:33.263 UTC: 	 Proxy valid for 21:39:20 hours
+DEBUG 2025-10-01 12:14:33.263 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:14:33.263 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:14:34.177 UTC: 	 username is fnenna
+INFO 2025-10-01 12:14:35.546 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:14:35.547 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:14:37.037 UTC: 	 username is fnenna
+INFO 2025-10-01 12:14:37.038 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:14:37.038 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:14:37.038 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:14:37.064 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:14:37.064 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 12:14:37.111 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+INFO 2025-10-01 12:14:37.111 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437 and copy (dummy) file 77b7c032-ada6-4a28-b4cc-487422424437.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:14:37.121 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/77b7c032-ada6-4a28-b4cc-487422424437.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp'
+INFO 2025-10-01 12:14:37.121 UTC: 	 Please wait...
+INFO 2025-10-01 12:14:39.053 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:14:39.053 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/77b7c032-ada6-4a28-b4cc-487422424437.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    event: [1759320878939] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759320878939] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/77b7c032-ada6-4a28-b4cc-487422424437.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    event: [1759320878939] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759320878939] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/77b7c032-ada6-4a28-b4cc-487422424437.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141437_77b7c032-ada6-4a28-b4cc-487422424437/77b7c032-ada6-4a28-b4cc-487422424437.tmp
+    
+INFO 2025-10-01 12:14:39.053 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 12:14:39.054 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:14:39.055 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:14:39.055 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 12:14:39.055 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:14:39.055 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 12:15:46.790 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:15:46.791 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:15:46.791 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:15:46.791 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:15:46.791 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:15:46.791 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:15:46.792 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:15:46.792 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:15:46.792 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:15:46.792 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:15:48.962 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:15:48.963 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:15:48.963 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:15:51.215 UTC: 	 output : 77883
+77882
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:15:51.215 UTC: 	 Proxy valid for 21:38:02 hours
+DEBUG 2025-10-01 12:15:51.215 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:15:51.215 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:15:52.139 UTC: 	 username is fnenna
+INFO 2025-10-01 12:15:52.945 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Options use: ['--site', 'T2_CH_CERN']
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:15:52.946 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:15:53.875 UTC: 	 username is fnenna
+INFO 2025-10-01 12:15:53.875 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:15:53.875 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:15:53.875 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:15:53.904 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:15:53.904 UTC: 	 Will check write permission in /store/user/fnenna on site T2_CH_CERN
+INFO 2025-10-01 12:15:53.949 UTC: 	 Will use PFN: davs://eoscms.cern.ch:443/eos/cms/store/user/fnenna/crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp
+INFO 2025-10-01 12:15:53.949 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d and copy (dummy) file 6237c34f-1aff-4177-9be3-0ff16a26025d.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:15:54.017 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp 'davs://eoscms.cern.ch:443/eos/cms/store/user/fnenna/crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp'
+INFO 2025-10-01 12:15:54.017 UTC: 	 Please wait...
+INFO 2025-10-01 12:15:56.230 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:15:56.230 UTC: 	   Stdout:
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp => davs://eoscms.cern.ch:443/eos/cms/store/user/fnenna/crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp
+    event: [1759320955952] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759320955952] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp => davs://eoscms.cern.ch:443/eos/cms/store/user/fnenna/crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp
+    event: [1759320955952] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759320955952] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp => davs://eoscms.cern.ch:443/eos/cms/store/user/fnenna/crab3checkwrite_20251001_141553_6237c34f-1aff-4177-9be3-0ff16a26025d/6237c34f-1aff-4177-9be3-0ff16a26025d.tmp
+    
+INFO 2025-10-01 12:15:56.230 UTC: 	   Stderr:
+    gfal-copy error: 1 (Operation not permitted) - DESTINATION MAKE_PARENT HTTP 403 : Permission refused 
+    
+INFO 2025-10-01 12:15:56.232 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:15:56.232 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_CH_CERN
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:15:56.232 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+INFO 2025-10-01 12:15:58.350 UTC: 	 Additional diagnostic info for CERN EOS
+== id ==>:
+uid=881416(felicenenna) gid=1399(cms) groups=1399(cms),818217(f)
+== voms-proxy-info -all ==>:
+subject   : /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=fnenna/CN=868185/CN=Felice Nenna/CN=723802888
+issuer    : /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=fnenna/CN=868185/CN=Felice Nenna
+identity  : /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=fnenna/CN=868185/CN=Felice Nenna
+type      : RFC3820 compliant impersonation proxy
+strength  : 2048
+path      : /tmp/x509up_u881416
+timeleft  : 21:37:56
+key usage : Digital Signature, Key Encipherment
+=== VO cms extension information ===
+VO        : cms
+subject   : /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=fnenna/CN=868185/CN=Felice Nenna
+issuer    : /DC=ch/DC=cern/OU=computers/CN=cms-auth.cern.ch
+attribute : /cms/Role=NULL/Capability=NULL
+attribute : /cms/itcms/Role=NULL/Capability=NULL
+timeleft  : 21:37:55
+uri       : voms-cms-auth.cern.ch:15000
+
+WARNING uberftp command not found. To get additional diagnostic info
+ log on lxplus, get a proxy and execute:
+ uberftp eoscmsftp.cern.ch pwd
+
+WARNING 2025-10-01 12:15:58.351 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:15:58.351 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:19:06.361 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:19:06.362 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:19:06.362 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:19:06.362 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:19:06.362 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:19:08.525 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:19:08.525 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:19:08.525 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:19:10.647 UTC: 	 output : 77684
+77683
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:19:10.647 UTC: 	 Proxy valid for 21:34:43 hours
+DEBUG 2025-10-01 12:19:10.647 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:19:10.647 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:19:12.184 UTC: 	 username is fnenna
+INFO 2025-10-01 12:19:12.982 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:19:12.982 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:19:13.911 UTC: 	 username is fnenna
+INFO 2025-10-01 12:19:13.912 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:19:13.912 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:19:13.912 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:19:13.938 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:19:13.938 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 12:19:14.010 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+INFO 2025-10-01 12:19:14.011 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07 and copy (dummy) file 226b6a8f-cb3b-471f-ab07-1702030faa07.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:19:14.019 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp'
+INFO 2025-10-01 12:19:14.019 UTC: 	 Please wait...
+INFO 2025-10-01 12:19:15.939 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:19:15.939 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    event: [1759321155836] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759321155836] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    event: [1759321155836] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759321155836] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_141913_226b6a8f-cb3b-471f-ab07-1702030faa07/226b6a8f-cb3b-471f-ab07-1702030faa07.tmp
+    
+INFO 2025-10-01 12:19:15.939 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 12:19:15.940 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:19:15.940 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:19:15.940 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 12:19:15.940 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:19:15.940 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 12:20:50.208 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:20:50.209 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:20:50.209 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:20:50.209 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:20:50.209 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:20:50.209 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:20:50.210 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:20:50.210 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:20:50.210 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:20:50.210 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:20:52.355 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:20:52.355 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:20:52.355 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:20:54.636 UTC: 	 output : 77580
+77579
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:20:54.636 UTC: 	 Proxy valid for 21:32:59 hours
+DEBUG 2025-10-01 12:20:54.636 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:20:54.636 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:20:55.565 UTC: 	 username is fnenna
+INFO 2025-10-01 12:20:56.420 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:20:56.421 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:20:57.290 UTC: 	 username is fnenna
+INFO 2025-10-01 12:20:57.290 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:20:57.290 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:20:57.291 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:20:57.320 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:20:57.321 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 12:20:57.365 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+INFO 2025-10-01 12:20:57.365 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92 and copy (dummy) file 20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:20:57.417 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp'
+INFO 2025-10-01 12:20:57.418 UTC: 	 Please wait...
+INFO 2025-10-01 12:20:59.287 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:20:59.287 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    event: [1759321259179] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759321259179] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    event: [1759321259179] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759321259179] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_142057_20f24b54-be23-43ae-a4d3-b2b6ef433d92/20f24b54-be23-43ae-a4d3-b2b6ef433d92.tmp
+    
+INFO 2025-10-01 12:20:59.287 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 12:20:59.288 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:20:59.288 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:20:59.288 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 12:20:59.288 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:20:59.288 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 12:46:23.938 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 12:46:23.941 UTC: 	 Checking credentials
+DEBUG 2025-10-01 12:46:23.941 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:46:23.941 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 12:46:23.941 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:46:26.047 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:46:26.047 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 12:46:26.048 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 12:46:28.369 UTC: 	 output : 76046
+76045
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 12:46:28.369 UTC: 	 Proxy valid for 21:07:25 hours
+DEBUG 2025-10-01 12:46:28.369 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:46:28.369 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:46:29.313 UTC: 	 username is fnenna
+INFO 2025-10-01 12:46:30.125 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 12:46:30.125 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 12:46:30.125 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 12:46:30.125 UTC: 	 Instance is None
+DEBUG 2025-10-01 12:46:30.125 UTC: 	 Server base url is None
+DEBUG 2025-10-01 12:46:30.125 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 12:46:30.126 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 12:46:31.602 UTC: 	 username is fnenna
+INFO 2025-10-01 12:46:31.603 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 12:46:31.603 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 12:46:31.603 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 12:46:31.633 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 12:46:31.633 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 12:46:31.713 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+INFO 2025-10-01 12:46:31.713 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524 and copy (dummy) file 7f7a905f-9770-4828-b405-75e5a7806524.tmp to /store/user/fnenna
+
+INFO 2025-10-01 12:46:31.723 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/7f7a905f-9770-4828-b405-75e5a7806524.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp'
+INFO 2025-10-01 12:46:31.723 UTC: 	 Please wait...
+INFO 2025-10-01 12:46:33.727 UTC: 	 Failed running copy command
+INFO 2025-10-01 12:46:33.728 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/7f7a905f-9770-4828-b405-75e5a7806524.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    event: [1759322793594] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759322793594] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/7f7a905f-9770-4828-b405-75e5a7806524.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    event: [1759322793594] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759322793594] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/7f7a905f-9770-4828-b405-75e5a7806524.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_144631_7f7a905f-9770-4828-b405-75e5a7806524/7f7a905f-9770-4828-b405-75e5a7806524.tmp
+    
+INFO 2025-10-01 12:46:33.728 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 12:46:33.729 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 12:46:33.729 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 12:46:33.729 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 12:46:33.729 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 12:46:33.730 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 13:50:47.292 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 13:50:47.293 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 13:50:47.293 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 13:50:47.293 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 13:50:47.293 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 13:50:47.293 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 13:50:47.294 UTC: 	 Checking credentials
+DEBUG 2025-10-01 13:50:47.294 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 13:50:47.294 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 13:50:47.294 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 13:50:49.346 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 13:50:49.346 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 13:50:49.346 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 13:50:51.340 UTC: 	 output : 72183
+72182
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 13:50:51.340 UTC: 	 Proxy valid for 20:03:02 hours
+DEBUG 2025-10-01 13:50:51.340 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 13:50:51.340 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 13:50:52.271 UTC: 	 username is fnenna
+INFO 2025-10-01 13:50:53.001 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 13:50:53.001 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 13:50:53.001 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 13:50:53.001 UTC: 	 Instance is None
+DEBUG 2025-10-01 13:50:53.001 UTC: 	 Server base url is None
+DEBUG 2025-10-01 13:50:53.002 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 13:50:53.002 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 13:50:53.834 UTC: 	 username is fnenna
+INFO 2025-10-01 13:50:53.835 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 13:50:53.835 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 13:50:53.835 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 13:50:53.861 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 13:50:53.861 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 13:50:53.911 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+INFO 2025-10-01 13:50:53.912 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857 and copy (dummy) file 16455205-3df2-4da3-abd0-79df47720857.tmp to /store/user/fnenna
+
+INFO 2025-10-01 13:50:53.919 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/16455205-3df2-4da3-abd0-79df47720857.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp'
+INFO 2025-10-01 13:50:53.919 UTC: 	 Please wait...
+INFO 2025-10-01 13:50:55.788 UTC: 	 Failed running copy command
+INFO 2025-10-01 13:50:55.789 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/16455205-3df2-4da3-abd0-79df47720857.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    event: [1759326655686] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759326655686] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/16455205-3df2-4da3-abd0-79df47720857.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    event: [1759326655686] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759326655686] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/16455205-3df2-4da3-abd0-79df47720857.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_155053_16455205-3df2-4da3-abd0-79df47720857/16455205-3df2-4da3-abd0-79df47720857.tmp
+    
+INFO 2025-10-01 13:50:55.789 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 13:50:55.790 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 13:50:55.790 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 13:50:55.790 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 13:50:55.790 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 13:50:55.790 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 17:25:07.014 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 17:25:07.015 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 17:25:07.015 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 17:25:07.015 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 17:25:07.015 UTC: 	 Executing command: 'submit'
+DEBUG 2025-10-01 17:25:07.015 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-10-01 17:25:07.017 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-10-01 17:25:07.017 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-10-01 17:25:07.047 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-10-01 17:25:07.049 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v3' already exists 
+Please change the requestName in the config file
+ERROR 2025-10-01 17:25:07.049 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v3' already exists 
+Please change the requestName in the config file
+INFO 2025-10-01 17:25:07.082 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log
+DEBUG 2025-10-01 18:05:14.350 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 18:05:14.350 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 18:05:14.350 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 18:05:14.350 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 18:05:14.351 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 18:05:14.351 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 18:05:14.352 UTC: 	 Checking credentials
+DEBUG 2025-10-01 18:05:14.352 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:14.352 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 18:05:14.352 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:16.521 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 18:05:16.522 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 18:05:16.522 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:18.630 UTC: 	 output : 56916
+56915
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 18:05:18.630 UTC: 	 Proxy valid for 15:48:35 hours
+DEBUG 2025-10-01 18:05:18.630 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 18:05:18.631 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 18:05:19.561 UTC: 	 username is fnenna
+INFO 2025-10-01 18:05:20.331 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 18:05:20.331 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 18:05:20.331 UTC: 	 Options use: ['--site', 'T2_IT_BARI']
+DEBUG 2025-10-01 18:05:20.332 UTC: 	 Instance is None
+DEBUG 2025-10-01 18:05:20.332 UTC: 	 Server base url is None
+DEBUG 2025-10-01 18:05:20.332 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 18:05:20.332 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 18:05:21.438 UTC: 	 username is fnenna
+INFO 2025-10-01 18:05:21.438 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 18:05:21.439 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 18:05:21.439 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 18:05:21.464 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 18:05:21.464 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_BARI
+ERROR 2025-10-01 18:05:21.512 UTC: 	 RSE does not exist.
+Details: RSE 'T2_IT_BARI' cannot be found in vo 'def'
+WARNING 2025-10-01 18:05:21.512 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 18:05:21.512 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 18:05:43.982 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 18:05:43.982 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 18:05:43.983 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 18:05:43.983 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 18:05:43.983 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 18:05:43.983 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 18:05:43.984 UTC: 	 Checking credentials
+DEBUG 2025-10-01 18:05:43.984 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:43.984 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 18:05:43.984 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:46.045 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 18:05:46.045 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 18:05:46.045 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 18:05:48.133 UTC: 	 output : 56886
+56885
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 18:05:48.134 UTC: 	 Proxy valid for 15:48:05 hours
+DEBUG 2025-10-01 18:05:48.134 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 18:05:48.134 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 18:05:49.098 UTC: 	 username is fnenna
+INFO 2025-10-01 18:05:49.810 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 18:05:49.810 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 18:05:49.810 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 18:05:49.811 UTC: 	 Instance is None
+DEBUG 2025-10-01 18:05:49.811 UTC: 	 Server base url is None
+DEBUG 2025-10-01 18:05:49.811 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 18:05:49.811 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 18:05:50.762 UTC: 	 username is fnenna
+INFO 2025-10-01 18:05:50.763 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 18:05:50.763 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 18:05:50.763 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 18:05:50.787 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 18:05:50.787 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 18:05:50.842 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+INFO 2025-10-01 18:05:50.843 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705 and copy (dummy) file 28c33135-7fc8-4de8-935c-d884e140a705.tmp to /store/user/fnenna
+
+INFO 2025-10-01 18:05:50.913 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/28c33135-7fc8-4de8-935c-d884e140a705.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp'
+INFO 2025-10-01 18:05:50.913 UTC: 	 Please wait...
+INFO 2025-10-01 18:05:52.679 UTC: 	 Failed running copy command
+INFO 2025-10-01 18:05:52.679 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/28c33135-7fc8-4de8-935c-d884e140a705.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    event: [1759341952569] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759341952569] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/28c33135-7fc8-4de8-935c-d884e140a705.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    event: [1759341952569] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759341952569] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/28c33135-7fc8-4de8-935c-d884e140a705.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_200550_28c33135-7fc8-4de8-935c-d884e140a705/28c33135-7fc8-4de8-935c-d884e140a705.tmp
+    
+INFO 2025-10-01 18:05:52.679 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 18:05:52.680 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 18:05:52.680 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 18:05:52.680 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 18:05:52.680 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 18:05:52.680 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-01 21:19:42.360 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-01 21:19:42.361 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-01 21:19:42.361 UTC: 	 Not using Singularity
+DEBUG 2025-10-01 21:19:42.361 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-01 21:19:42.361 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-01 21:19:42.361 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-01 21:19:42.362 UTC: 	 Checking credentials
+DEBUG 2025-10-01 21:19:42.362 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-01 21:19:42.362 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-01 21:19:42.362 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-01 21:19:44.351 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 21:19:44.351 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-01 21:19:44.351 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-01 21:19:46.450 UTC: 	 output : 45248
+45247
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-01 21:19:46.450 UTC: 	 Proxy valid for 12:34:07 hours
+DEBUG 2025-10-01 21:19:46.450 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 21:19:46.450 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 21:19:47.365 UTC: 	 username is fnenna
+INFO 2025-10-01 21:19:48.089 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Instance is None
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Server base url is None
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Retrieving username ...
+DEBUG 2025-10-01 21:19:48.090 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-01 21:19:48.958 UTC: 	 username is fnenna
+INFO 2025-10-01 21:19:48.959 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-01 21:19:48.959 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-01 21:19:48.959 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-01 21:19:48.984 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-01 21:19:48.984 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-01 21:19:49.113 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+INFO 2025-10-01 21:19:49.113 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a and copy (dummy) file f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp to /store/user/fnenna
+
+INFO 2025-10-01 21:19:49.120 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp'
+INFO 2025-10-01 21:19:49.120 UTC: 	 Please wait...
+INFO 2025-10-01 21:19:50.818 UTC: 	 Failed running copy command
+INFO 2025-10-01 21:19:50.819 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    event: [1759353590716] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759353590716] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    event: [1759353590716] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759353590716] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251001_231948_f6408347-a6cf-49f4-8eb3-09a6af7d0b1a/f6408347-a6cf-49f4-8eb3-09a6af7d0b1a.tmp
+    
+INFO 2025-10-01 21:19:50.819 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-01 21:19:50.820 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-01 21:19:50.820 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-01 21:19:50.820 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-01 21:19:50.820 UTC: 	 Command checkwrite failed
+ERROR 2025-10-01 21:19:50.820 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 Not using Singularity
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-02 06:22:07.701 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-02 06:22:07.703 UTC: 	 Checking credentials
+DEBUG 2025-10-02 06:22:07.703 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-02 06:22:07.703 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-02 06:22:07.703 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-02 06:22:09.961 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 06:22:09.961 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-02 06:22:09.961 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-02 06:22:12.031 UTC: 	 output : 12703
+12702
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 06:22:12.032 UTC: 	 Proxy valid for 03:31:42 hours
+DEBUG 2025-10-02 06:22:12.032 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 06:22:12.032 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 06:22:12.976 UTC: 	 username is fnenna
+INFO 2025-10-02 06:22:14.155 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-02 06:22:14.155 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-02 06:22:14.156 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-02 06:22:14.156 UTC: 	 Instance is None
+DEBUG 2025-10-02 06:22:14.156 UTC: 	 Server base url is None
+DEBUG 2025-10-02 06:22:14.156 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 06:22:14.156 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 06:22:15.059 UTC: 	 username is fnenna
+INFO 2025-10-02 06:22:15.060 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-02 06:22:15.060 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-02 06:22:15.060 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-02 06:22:15.091 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-02 06:22:15.091 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-02 06:22:15.210 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+INFO 2025-10-02 06:22:15.210 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921 and copy (dummy) file d9054740-f743-4cd6-a368-aff0bd120921.tmp to /store/user/fnenna
+
+INFO 2025-10-02 06:22:15.219 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/d9054740-f743-4cd6-a368-aff0bd120921.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp'
+INFO 2025-10-02 06:22:15.220 UTC: 	 Please wait...
+INFO 2025-10-02 06:22:17.001 UTC: 	 Failed running copy command
+INFO 2025-10-02 06:22:17.002 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/d9054740-f743-4cd6-a368-aff0bd120921.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    event: [1759386136898] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759386136899] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/d9054740-f743-4cd6-a368-aff0bd120921.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    event: [1759386136899] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759386136899] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/d9054740-f743-4cd6-a368-aff0bd120921.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_082215_d9054740-f743-4cd6-a368-aff0bd120921/d9054740-f743-4cd6-a368-aff0bd120921.tmp
+    
+INFO 2025-10-02 06:22:17.002 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-02 06:22:17.002 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-02 06:22:17.003 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-02 06:22:17.003 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-02 06:22:17.003 UTC: 	 Command checkwrite failed
+ERROR 2025-10-02 06:22:17.003 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-02 08:47:19.437 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-02 08:47:19.437 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-02 08:47:19.438 UTC: 	 Not using Singularity
+DEBUG 2025-10-02 08:47:19.438 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-02 08:47:19.438 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-02 08:47:19.438 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-02 08:47:19.439 UTC: 	 Checking credentials
+DEBUG 2025-10-02 08:47:19.439 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:47:19.439 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-02 08:47:19.439 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:47:21.527 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 08:47:21.528 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-02 08:47:21.528 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:47:23.655 UTC: 	 output : 3991
+3990
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 08:47:23.655 UTC: 	 Proxy valid for 01:06:30 hours
+DEBUG 2025-10-02 08:47:23.655 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 08:47:23.655 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 08:47:24.652 UTC: 	 username is fnenna
+INFO 2025-10-02 08:47:25.742 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Instance is None
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Server base url is None
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 08:47:25.743 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 08:47:26.661 UTC: 	 username is fnenna
+INFO 2025-10-02 08:47:26.662 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-02 08:47:26.662 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-02 08:47:26.662 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-02 08:47:26.691 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-02 08:47:26.691 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-02 08:47:26.737 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+INFO 2025-10-02 08:47:26.737 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04 and copy (dummy) file b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp to /store/user/fnenna
+
+INFO 2025-10-02 08:47:26.745 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp'
+INFO 2025-10-02 08:47:26.746 UTC: 	 Please wait...
+INFO 2025-10-02 08:47:28.665 UTC: 	 Failed running copy command
+INFO 2025-10-02 08:47:28.665 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    event: [1759394848555] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759394848555] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    event: [1759394848555] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759394848555] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_104726_b4a3857d-f60d-450c-aed8-4655e4d4ed04/b4a3857d-f60d-450c-aed8-4655e4d4ed04.tmp
+    
+INFO 2025-10-02 08:47:28.665 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-02 08:47:28.667 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-02 08:47:28.667 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-02 08:47:28.667 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-02 08:47:28.667 UTC: 	 Command checkwrite failed
+ERROR 2025-10-02 08:47:28.667 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 Not using Singularity
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 Executing command: 'checkwrite'
+DEBUG 2025-10-02 08:59:40.751 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+DEBUG 2025-10-02 08:59:40.752 UTC: 	 Checking credentials
+DEBUG 2025-10-02 08:59:40.752 UTC: 	 Found proxy file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:59:40.752 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2025-10-02 08:59:40.752 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:59:42.934 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 08:59:42.934 UTC: 	 Getting proxy life time left
+DEBUG 2025-10-02 08:59:42.934 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u881416
+DEBUG 2025-10-02 08:59:45.141 UTC: 	 output : 3249
+3248
+
+ error: 
+ retcode : 0
+DEBUG 2025-10-02 08:59:45.141 UTC: 	 Proxy valid for 00:54:08 hours
+DEBUG 2025-10-02 08:59:45.142 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 08:59:45.142 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 08:59:46.058 UTC: 	 username is fnenna
+INFO 2025-10-02 08:59:46.888 UTC: 	 Rucio client intialized for account fnenna
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Command use: checkwrite
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Options use: ['--site', 'T2_IT_Bari']
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Instance is None
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Server base url is None
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Retrieving username ...
+DEBUG 2025-10-02 08:59:46.888 UTC: 	 Retrieving username from CRIC...
+DEBUG 2025-10-02 08:59:47.796 UTC: 	 username is fnenna
+INFO 2025-10-02 08:59:47.796 UTC: 	 Will check write permission in the default location /store/user/<username>
+INFO 2025-10-02 08:59:47.797 UTC: 	 Validating LFN /store/user/fnenna...
+INFO 2025-10-02 08:59:47.797 UTC: 	 LFN /store/user/fnenna is valid.
+INFO 2025-10-02 08:59:47.825 UTC: 	 Will use `gfal-copy`, `gfal-rm` commands for checking write permissions
+INFO 2025-10-02 08:59:47.825 UTC: 	 Will check write permission in /store/user/fnenna on site T2_IT_Bari
+INFO 2025-10-02 08:59:47.911 UTC: 	 Will use PFN: davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+INFO 2025-10-02 08:59:47.911 UTC: 	 
+Attempting to create (dummy) directory crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6 and copy (dummy) file 2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp to /store/user/fnenna
+
+INFO 2025-10-02 08:59:47.920 UTC: 	 Executing command: which scram >/dev/null 2>&1 && eval `scram unsetenv -sh`; gfal-copy -p -v -t 180 file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp 'davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp'
+INFO 2025-10-02 08:59:47.920 UTC: 	 Please wait...
+INFO 2025-10-02 08:59:49.900 UTC: 	 Failed running copy command
+INFO 2025-10-02 08:59:49.900 UTC: 	   Stdout:
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    Copying 85 bytes file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    event: [1759395589773] BOTH   GFAL2:CORE:COPY	LIST:ENTER	
+    event: [1759395589773] BOTH   GFAL2:CORE:COPY	LIST:ITEM	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    event: [1759395589773] BOTH   GFAL2:CORE:COPY	LIST:EXIT	
+    event: [1759395589773] BOTH   http_plugin	PREPARE:ENTER	file:///lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp => davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    WARNING (SEToken) Could not retrieve any token for davs://webdav.recas.ba.infn.it:8443/cms/store/user/fnenna/crab3checkwrite_20251002_105947_2c472338-b52b-4f97-ae16-9a851e21d3a6/2c472338-b52b-4f97-ae16-9a851e21d3a6.tmp
+    
+INFO 2025-10-02 08:59:49.900 UTC: 	   Stderr:
+    gfal-copy error: 112 (Host is down) - DESTINATION OVERWRITE   Result (Neon): Server certificate verification failed: certificate has expired after 1 attempts
+    
+INFO 2025-10-02 08:59:49.901 UTC: 	 
+Checkwrite Result:
+INFO 2025-10-02 08:59:49.901 UTC: 	 Unable to check write permission in /store/user/fnenna on site T2_IT_Bari
+Please try again later or contact the site administrators sending them the 'crab checkwrite' output as printed above.
+INFO 2025-10-02 08:59:49.901 UTC: 	 Note: You cannot write to a site if you did not ask permission.
+WARNING 2025-10-02 08:59:49.901 UTC: 	 Command checkwrite failed
+ERROR 2025-10-02 08:59:49.901 UTC: 	 Caught CommandFailedException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 144, in __call__
+    raise CommandFailedException("Command %s failed" % str(args[0]))
+CRABClient.ClientExceptions.CommandFailedException: Command checkwrite failed
+DEBUG 2025-10-02 09:06:29.376 UTC: 	 CRAB Client version: v3.250820
+DEBUG 2025-10-02 09:06:29.376 UTC: 	 Running on: Linux ui-al9.recas.ba.infn.it 5.14.0-427.26.1.el9_4.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Jul 17 15:51:13 EDT 2024 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2025-10-02 09:06:29.376 UTC: 	 Not using Singularity
+DEBUG 2025-10-02 09:06:29.376 UTC: 	 Operating System: AlmaLinux 9.5 (Teal Serval)
+DEBUG 2025-10-02 09:06:29.376 UTC: 	 Executing command: 'submit'
+DEBUG 2025-10-02 09:06:29.377 UTC: 	 Found CRAB cache file /lustrehome/felicenenna/.crab3
+INFO 2025-10-02 09:06:29.377 UTC: 	 Will use CRAB configuration file crab_TenMuE_0_20_Phase2_step2_cfg.py
+DEBUG 2025-10-02 09:06:29.378 UTC: 	 Loading CRAB configuration file.
+DEBUG 2025-10-02 09:06:29.397 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2025-10-02 09:06:29.400 UTC: 	 Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v3' already exists 
+Please change the requestName in the config file
+ERROR 2025-10-02 09:06:29.400 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/submit.py", line 35, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/Commands/SubCommand.py", line 328, in __init__
+    self.requestarea, self.requestname, self.logfile = createWorkArea(
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.250820.00/lib/CRABClient/ClientUtilities.py", line 392, in createWorkArea
+    raise ConfigException("Working area '%s' already exists \nPlease change the requestName in the config file" % fullpath)
+CRABClient.ClientExceptions.ConfigException: Working area '/lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab_projects/crab_140X_mcRun4_TenMuPt_1_7_RECO_RECOSIM_newPAT_VALIDATION_DQM_newCustomArbitration_v3' already exists 
+Please change the requestName in the config file
+INFO 2025-10-02 09:06:29.416 UTC: 	 Log file is /lustrehome/felicenenna/tau3mu/new_al9/CMSSW_14_0_17/src/MC_generation/TenMuonGun/CrabSubmission/crab.log

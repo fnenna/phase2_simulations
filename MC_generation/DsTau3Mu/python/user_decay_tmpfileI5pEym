@@ -1,0 +1,18 @@
+Alias myD_s+ D_s+
+Alias myD_s- D_s-
+Alias mytau+ tau+
+Alias mytau- tau-
+ChargeConj myD_s+ myD_s-
+ChargeConj mytau+ mytau-
+
+Decay myD_s-
+1.0 mytau-    anti-nu_tau         SLN; 
+Enddecay
+CDecay myD_s+
+
+Decay mytau-
+1.0 mu-    mu+    mu-             PHOTOS PHSP;
+Enddecay
+CDecay mytau+
+
+End
